@@ -1,10 +1,33 @@
 # WSC 2026 "Are We There Yet?": key terms, all 15 sections
 
-**Interactive version:** [index.html](index.html) is a searchable study page with a hide-definitions quiz mode and ticks for terms you know. Download it and open it in any browser, or view it online at https://htmlpreview.github.io/?https://github.com/irridenta/Irridenta/blob/wsc-2026-key-terms/index.html
+**Interactive version:** [index.html](index.html) is a searchable study page with a picture gallery for each section, a quiz mode that hides definitions or picture names, and ticks for terms you know. Download it and open it in any browser, or view it online at https://htmlpreview.github.io/?https://github.com/irridenta/Irridenta/blob/wsc-2026-key-terms/index.html
 
 From **Introductory Questions** (Section 1) to **Concluding Questions** (Section 15): 947 key terms from 103 study units, grouped by section and then by study unit.
 
 Source: the "Key terms" list of each Learn unit on *Are We There Yet Prep* (github.com/divergentq2/wsc-2026-prep, live at https://divergentq2.github.io/wsc-2026-prep/), taken from the repository as of 11 December 2026. That site is an unofficial study aid, written with AI help, and says many facts were not re-checked; check anything you rely on.
+
+<!-- pictures:start -->
+## Pictures, section by section
+
+147 titled pictures, one gallery per section. A term gets a picture only when it names something concrete (an artwork, instrument, building, person, place or document), or a concept with one standard image (such as the Gartner hype cycle). Images are lead images of English Wikipedia articles, freely licensed on Wikimedia Commons; each gallery ends with its credits.
+
+- [Section 1: Introductory Questions](pictures/01-introductory-questions.md): 4 pictures
+- [Section 2: Progress, Not Regress](pictures/02-progress-not-regress.md): 5 pictures
+- [Section 3: More To Do Than Can Ever Be Listed](pictures/03-more-to-do-than-can-ever-be-listed.md): 2 pictures
+- [Section 4: The End is Nearish](pictures/04-the-end-is-nearish.md): 11 pictures
+- [Section 5: There's a Draft in Here](pictures/05-there-s-a-draft-in-here.md): 5 pictures
+- [Section 6: We're All in This to Get There](pictures/06-we-re-all-in-this-to-get-there.md): 19 pictures
+- [Section 7: Where the Sidewalk Starts](pictures/07-where-the-sidewalk-starts.md): 11 pictures
+- [Section 8: Monkey See, Monkey Prototype](pictures/08-monkey-see-monkey-prototype.md): 7 pictures
+- [Section 9: The Lovely and the Liminal](pictures/09-the-lovely-and-the-liminal.md): 3 pictures
+- [Section 10: Going Pains](pictures/10-going-pains.md): 7 pictures
+- [Section 11: Home and Wandering](pictures/11-home-and-wandering.md): 18 pictures
+- [Section 12: Where We're Going, We'll Still Need Them](pictures/12-where-we-re-going-we-ll-still-need-them.md): 23 pictures
+- [Section 13: Call of Duty-Free](pictures/13-call-of-duty-free.md): 8 pictures
+- [Section 14: Next Year in Futurism](pictures/14-next-year-in-futurism.md): 21 pictures
+- [Section 15: Concluding Questions](pictures/15-concluding-questions.md): 3 pictures
+
+<!-- pictures:end -->
 
 ## Contents
 
